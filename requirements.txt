@@ -1,0 +1,15 @@
+# Telegram Bot Framework
+python-telegram-bot>=20.0
+python-telegram-bot[rate-limiter]>=20.0
+
+# Data Processing
+ijson>=3.2
+python-dotenv>=1.0
+cachetools>=5.3
+emoji>=2.8
+
+# Standard library equivalents (already included in Python)
+# sqlite3 - built-in
+# json - built-in
+# datetime - built-in
+# collections - built-in
